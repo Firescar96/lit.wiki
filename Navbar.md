@@ -1,0 +1,1 @@
+The Navbar element is not very complex. It accepts as a property a page name which determines which page will appear highlighted. This allows every page to import it and change it's look. The sick looking Lit-BAMF logo is preformated text which is stored in its own file and imported by the Navbar.
