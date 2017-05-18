@@ -1,5 +1,4 @@
-### Lit
-- [Home](https://github.com/Firescar96/lit/wiki)
+#### [Home](https://github.com/Firescar96/lit/wiki)
 
 #### [Lit-BAMF](https://github.com/Firescar96/lit/wiki/Lit-BAMF)
 - [Lit Client](https://github.com/Firescar96/lit/wiki/LitClient)
