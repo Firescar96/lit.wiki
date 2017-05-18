@@ -16,3 +16,5 @@ This is a guide to the structure of Lit-BAMF to aid current and future developer
 - _package.json_ this should be familiar to any javascript developer, it includes packages necessary for building Lit-BAMF
 - _server.go_ most page routing happens client side so excluding paths prefixed with `ws`, `images`, `js`, and `style` the server simply responds with the index.html
 - _webpack.config.js_ this configuration specifies how to build the js and sass files
+
+Although Lit has the capability to support multiple blockchains, Lit-BAMF currently only supports the Bitcoin Testnet4.
