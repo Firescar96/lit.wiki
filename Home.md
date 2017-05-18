@@ -1,1 +1,1 @@
-Welcome to the lit wiki!
+![Lit Logo](https://github.com/mit-dci/lit/raw/master/litlogo145.png)
