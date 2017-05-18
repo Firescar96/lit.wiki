@@ -2,6 +2,8 @@ A detailed description of how webpack works and how to write a config is outside
 - https://medium.com/@housecor/browserify-vs-webpack-b3d7ca08a0a9
 - https://webpack.js.org/concepts/
 
+It's important to note that a feature of webpack is recursive file loading. Even though only main.js is included in the webpack config as the entry point, all the files in the js folder eventually get bundled as they are ultimately imported by main.js. The entry to Lit-BAMF is `main.js` so this is the first file that's loaded when a user opens Lit-BAMF. Depending on the url path the user is redirected to the appropriate page. Unless they specifically request the [Legacy](https://github.com/Firescar96/lit/wiki/Legacy) or [Channels](https://github.com/Firescar96/lit/wiki/Channels) page, they are by default sent to the [Overview](https://github.com/Firescar96/lit/wiki/Overview) page.
+
 Lit-BAMF uses webpack for building JavaScript and Sass files. Additionally there are two ways to run webpack to speed up development.
 
 #### 1. updating the git repository
